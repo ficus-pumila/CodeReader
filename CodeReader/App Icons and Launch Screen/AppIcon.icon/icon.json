@@ -1,0 +1,45 @@
+{
+  "fill" : {
+    "automatic-gradient" : "extended-srgb:0.00000,0.53333,1.00000,1.00000"
+  },
+  "groups" : [
+    {
+      "layers" : [
+        {
+          "image-name" : "05-code-lines.png",
+          "name" : "05-code-lines"
+        },
+        {
+          "image-name" : "04-front-document.png",
+          "name" : "04-front-document"
+        },
+        {
+          "image-name" : "03-middle-document.png",
+          "name" : "03-middle-document"
+        },
+        {
+          "image-name" : "02-back-document.png",
+          "name" : "02-back-document"
+        },
+        {
+          "image-name" : "01-background.png",
+          "name" : "01-background"
+        }
+      ],
+      "shadow" : {
+        "kind" : "neutral",
+        "opacity" : 0.5
+      },
+      "translucency" : {
+        "enabled" : true,
+        "value" : 0.3
+      }
+    }
+  ],
+  "supported-platforms" : {
+    "circles" : [
+      "watchOS"
+    ],
+    "squares" : "shared"
+  }
+}
